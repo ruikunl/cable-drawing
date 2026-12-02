@@ -1,6 +1,6 @@
 # cable-drawing
 
-一个用于线束工程图生成与修订的 Codex 技能，附带可运行的虚构演示。重点是逐芯连接可追溯、确认状态可靠、卡扣与孔号同步、逐根颜色文字，以及既有正式图框和编号的保护。
+一个用于线束工程图生成、修订及PDF转CAD工作流的 Codex 技能，附带可运行的虚构制图演示。重点是逐芯连接可追溯、确认状态可靠、卡扣与孔号同步、逐根颜色文字、正式图框和编号保护，以及原生CAD保存重开验收。
 
 本包只包含通用规则、原创通用接头示意、无业务信息的空白图框和从零构造的虚构案例。没有真实项目图纸、公司标识、接线数据或第三方厂家手册。
 
@@ -12,6 +12,7 @@
 | `references/drawing-rules.md` | 确认、总成、针位、线色与图框保护规则 |
 | `references/input-schema.md` | 演示输入结构和支持边界 |
 | `references/release-checklist.md` | 制图验收与公开分享检查 |
+| `references/cad-conversion.md` | PDF转DXF、特殊线型与原生CAD往返验收规则 |
 | `scripts/build_demo.py` | 四个固定虚构布局的生成入口 |
 | `assets/connectors/` | 原创通用接头 JSON、SVG、DXF 示意 |
 | `templates/blank_frame.pdf`、`templates/blank_frame.svg` | 无公司标识与业务值的空白图框 |
@@ -64,6 +65,14 @@ python3 scripts/build_demo.py --output demo-output --font /path/to/font.ttf
 `build_demo.py` 读取附带的固定 `synthetic.json`，演示已实现的四种布局。它没有任意输入文件参数，不是任意线表导入器，也不自动确认电气连接、识别实际接头、验证实际针序或更新任意正式 PDF。修改或扩展数据前先阅读 [输入格式](references/input-schema.md)；新增布局需要同步实现渲染与验证。
 
 实际项目应按 [制图规则](references/drawing-rules.md) 接入自己的源记录和确认历史。已有正式图纸要沿用其当前图框、标识、编号、名称、版本和文件名，不用本包空白模板覆盖；完成总册后按已核实映射拆分。图纸状态与演示是否运行成功是两回事。
+
+### PDF转CAD
+
+[CAD转换与验收](references/cad-conversion.md) 提供可复用的转换决策与检查规则：可见内容和裁剪、可编辑文字、相对图片路径、宽骨架及白导线表达、原生CAD复存与再次渲染、修复型审计的副作用等。
+
+这部分是工作流指导，公开包尚未包含通用整页PDF→DXF转换器，也未使 `build_demo.py` 增加整图DXF输出。执行时需要接入目标项目实际可用的转换实现与CAD工具。随附接头DXF只表示局部通用示意。
+
+转换后的几何通常保持纸面毫米坐标；尺寸文字不自动成为参数化尺寸或实物比例模型。交付DXF时保留其图片资源，明确字体、索引色和线宽近似，以及实际验证过的软件与版本。
 
 ## 分享与许可
 
