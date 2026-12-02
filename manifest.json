@@ -1,0 +1,214 @@
+{
+  "schema_version": "1.0",
+  "fictional": true,
+  "scope": "four_bounded_schematic_demos_only",
+  "asset_count": 13,
+  "demo_count": 4,
+  "generated_files": [
+    {
+      "path": "assets/connectors/generic_circular_04.dxf",
+      "sha256": "3e5c7fcf45cc2757add2b2cbbc78eb906363126f0587120db8c4c9f0fab05829"
+    },
+    {
+      "path": "assets/connectors/generic_circular_04.json",
+      "sha256": "777266ffbe8808f6dfcd0912e33d0d519c3cb4fb0bd80f30014cf394b7b0d3fe"
+    },
+    {
+      "path": "assets/connectors/generic_circular_04.svg",
+      "sha256": "9d05f8686bf544d331ea2525934df5228b30fd3c0ff97b5c0b41b6ae77cbc6ef"
+    },
+    {
+      "path": "assets/connectors/generic_double_04.dxf",
+      "sha256": "61d1ea396f6aa947f5891d3aed93f86afd1da61b85bd848bfd1291fbdaf086cc"
+    },
+    {
+      "path": "assets/connectors/generic_double_04.json",
+      "sha256": "fc1fe68827f74b8743bad38f282ab1475b6ecdb554a5431f508c45242e45a849"
+    },
+    {
+      "path": "assets/connectors/generic_double_04.svg",
+      "sha256": "c04ffe1ab160581531f08cd1cd990170ef60665feabbb37f4c22807784990d75"
+    },
+    {
+      "path": "assets/connectors/generic_double_06.dxf",
+      "sha256": "cbf7d3238bba73fb7e5440f08a59a712a81e433bf0af579c675be7027601bf3e"
+    },
+    {
+      "path": "assets/connectors/generic_double_06.json",
+      "sha256": "1044954021c6f302835ad750cf2b2087625cc53fd46577e4f3708c12ca1dce65"
+    },
+    {
+      "path": "assets/connectors/generic_double_06.svg",
+      "sha256": "9b9399418ce8ebc5639043b394288517e04f5baac9ddc15fbb234c45bbb4cdd8"
+    },
+    {
+      "path": "assets/connectors/generic_double_08.dxf",
+      "sha256": "37c39c6098961a70917bff0decb31c18247a25d8f28f2fd22753ab30e2259bb4"
+    },
+    {
+      "path": "assets/connectors/generic_double_08.json",
+      "sha256": "990239c251d0ced122b76a98c79f927ab747c853da90a942f3f0ca29c0ae1abb"
+    },
+    {
+      "path": "assets/connectors/generic_double_08.svg",
+      "sha256": "59979742aa54448a0c257ab12cfaa1cda4ed09f56515b0fec8b505a615878edb"
+    },
+    {
+      "path": "assets/connectors/generic_ferrule.dxf",
+      "sha256": "74bc5a388c89c6383c8f3b55280dc1035484525c8b54e6088f8f674b55963db9"
+    },
+    {
+      "path": "assets/connectors/generic_ferrule.json",
+      "sha256": "1c40649456cc679d77faf1d8c3733d6ed6f96685d16d98501e67f41c82fa8599"
+    },
+    {
+      "path": "assets/connectors/generic_ferrule.svg",
+      "sha256": "d9938cb77428a4a11cd95eb8c8802464ec3409129b62c187d9192b3c69f53eb4"
+    },
+    {
+      "path": "assets/connectors/generic_fork.dxf",
+      "sha256": "1a416abd5213fc6dd9bc68c3cf3508ecbf857a2f070979d3277ed669467d2ecf"
+    },
+    {
+      "path": "assets/connectors/generic_fork.json",
+      "sha256": "b31c6d7f2729c01b8277e7b71cb675e6eff3518f57438d0dbe74e9aff96f93de"
+    },
+    {
+      "path": "assets/connectors/generic_fork.svg",
+      "sha256": "0f701a308da04c9308e87d5e22b05699e84d24ec907534b2356bc0726479e504"
+    },
+    {
+      "path": "assets/connectors/generic_ribbon_10.dxf",
+      "sha256": "84419cf6f9c0633cad7573b8a980b9deb83411d91a48a4776e484ad7916ecff9"
+    },
+    {
+      "path": "assets/connectors/generic_ribbon_10.json",
+      "sha256": "07a57cc2e89fa308e9631f94432af76b12c9b5652410db77d3c482b97d83f3b1"
+    },
+    {
+      "path": "assets/connectors/generic_ribbon_10.svg",
+      "sha256": "9bf2463ea4449905f0b4656982125a9d7d603207900213e5b42bbad371037ff5"
+    },
+    {
+      "path": "assets/connectors/generic_ribbon_12.dxf",
+      "sha256": "b0f33714809880258e898c9b0ebb96c8c25ab4efd9617fbed79ce05389d377a9"
+    },
+    {
+      "path": "assets/connectors/generic_ribbon_12.json",
+      "sha256": "733c13ae4858774cf6dd55710f0c42b240191d3cc01e6e9d4e2d7c58ea209795"
+    },
+    {
+      "path": "assets/connectors/generic_ribbon_12.svg",
+      "sha256": "230fc12274b75b36d04fd24d7246f4bbfa8a7071180ff2a44dfc51fa160243b5"
+    },
+    {
+      "path": "assets/connectors/generic_ribbon_16.dxf",
+      "sha256": "00515fb6d2f69623fbe4baf223bf19d43703b4f07a1a0cba186aa20a6fe2fba5"
+    },
+    {
+      "path": "assets/connectors/generic_ribbon_16.json",
+      "sha256": "4fb4671f8270306d45ddd9267e014daee57f4a2d62f36ec08326cc40dcd42374"
+    },
+    {
+      "path": "assets/connectors/generic_ribbon_16.svg",
+      "sha256": "862cf736095188c801463f717170730fdec927668f49492cda7fd737cb7ce2e1"
+    },
+    {
+      "path": "assets/connectors/generic_single_02.dxf",
+      "sha256": "5bd8c711fb5ca1d262500712ac466316382d576f39390542a95a457438821677"
+    },
+    {
+      "path": "assets/connectors/generic_single_02.json",
+      "sha256": "bcab834b09e1aaf39d3cef34e08ba808e720dedbfc3f3c1d580f387278c4d96a"
+    },
+    {
+      "path": "assets/connectors/generic_single_02.svg",
+      "sha256": "d3707db370d6b308443641c89bcc8f8593988283fc9d0165761e6847b764635e"
+    },
+    {
+      "path": "assets/connectors/generic_single_04.dxf",
+      "sha256": "fd1595feeeb4363a0004e033cc64264ee5eb97f7231e41a6dd892de34d3e919d"
+    },
+    {
+      "path": "assets/connectors/generic_single_04.json",
+      "sha256": "882c7d75cef31d25ac681ce765e37f71b72d02c6dc625be891030a9b796941ba"
+    },
+    {
+      "path": "assets/connectors/generic_single_04.svg",
+      "sha256": "a9686d6cfe5e054f6140c994fea5e8e1213c89b876f70e5c3d9a885f58b2ce83"
+    },
+    {
+      "path": "assets/connectors/generic_single_06.dxf",
+      "sha256": "e314dde7cf952388cbe1a0d413c24d6f4f33df3a8875430add6084f21a0f38be"
+    },
+    {
+      "path": "assets/connectors/generic_single_06.json",
+      "sha256": "85bf22a9aebf7cdfa43434faf8e249a318de1a18341b60e8f5e2b3a3da5d0f73"
+    },
+    {
+      "path": "assets/connectors/generic_single_06.svg",
+      "sha256": "8f17f52328327fc215a376aba3847789c1f1bccb3b60d86b9541c92b785c2704"
+    },
+    {
+      "path": "assets/connectors/generic_single_08.dxf",
+      "sha256": "c53b6690416614c9f50fb3188e3bd7287a080651c9cd1d0baececd609620efcb"
+    },
+    {
+      "path": "assets/connectors/generic_single_08.json",
+      "sha256": "2f0e038871ce956ca2fe37320d576255426e45d7bec8d083a159c3c6db3ac5f8"
+    },
+    {
+      "path": "assets/connectors/generic_single_08.svg",
+      "sha256": "0af01820081bb46f3c6b4710573f6dd6b5f167f5793427e771ca4bbfc9516b01"
+    },
+    {
+      "path": "examples/fictional/circular_expanded.pdf",
+      "sha256": "56d6fce4cf24c7686f72b0d2eeed14ca8580435f51a30342ddd9d8fee4adf90d"
+    },
+    {
+      "path": "examples/fictional/circular_expanded.svg",
+      "sha256": "9ba11ea2db1fd20d01d893aaa3190e12888ea2b2883a95f3060fbc3b6f04b8c6"
+    },
+    {
+      "path": "examples/fictional/demo_booklet.pdf",
+      "sha256": "982a997f9ef336f855264a0baa60fe7c246cf906123ca81070620edb36e1f8db"
+    },
+    {
+      "path": "examples/fictional/ribbon_fanout.pdf",
+      "sha256": "5d024b591823a82c82b59b521194e36995cd87ca3132a35f92c7752402a07e70"
+    },
+    {
+      "path": "examples/fictional/ribbon_fanout.svg",
+      "sha256": "f8277bf8e9809264d8ea53a0c0cfc9e37852f3822dba727ebff685e9483141fe"
+    },
+    {
+      "path": "examples/fictional/small_double_row.pdf",
+      "sha256": "16ff15c42ecfa2fe477903f31665ee82477a1a54322e4eb01e89e4c6d10c54dc"
+    },
+    {
+      "path": "examples/fictional/small_double_row.svg",
+      "sha256": "79dbf76f16e30f50b4e8626e438d742ace6392604742cf2fc834a9135fde2ba6"
+    },
+    {
+      "path": "examples/fictional/synthetic.json",
+      "sha256": "68dac7d89346624d846939c51f1659d6534763de1042b1c2bd90f6b4f135f88b"
+    },
+    {
+      "path": "examples/fictional/y_branch.pdf",
+      "sha256": "9ba9660156807a0064c23987c0740a48318a3de67e1b7a847b2b41d793b083e9"
+    },
+    {
+      "path": "examples/fictional/y_branch.svg",
+      "sha256": "ceaa5d9a6334e750143ea00b380f7fda206907c6166391dc9560b0ca11685340"
+    },
+    {
+      "path": "templates/blank_frame.pdf",
+      "sha256": "d7d40f6def7ce590471cdc7a3cbf187f8a7484c4882ff5a674320ff51b31c90d"
+    },
+    {
+      "path": "templates/blank_frame.svg",
+      "sha256": "a1d3d5a5cc8b086db97bcb6da59d059f113421de2b57c0b6c3e3cdc462635fe2"
+    }
+  ],
+  "font_policy": "built_in_Helvetica_or_user_supplied_TrueType_no_path_recorded"
+}

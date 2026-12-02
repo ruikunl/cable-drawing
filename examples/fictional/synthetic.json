@@ -1,0 +1,412 @@
+{
+  "schema_version": "1.0",
+  "fictional": true,
+  "metadata": {
+    "company": "",
+    "logo": "",
+    "cable_name": "",
+    "drawing_no": "",
+    "cable_no": "",
+    "revision": "",
+    "drawn_by": "",
+    "checked_by": ""
+  },
+  "demos": [
+    {
+      "id": "small_double_row",
+      "style": "small_double_row",
+      "connectors": [
+        {
+          "id": "A",
+          "asset": "generic_double_04"
+        },
+        {
+          "id": "B",
+          "asset": "generic_single_04"
+        }
+      ],
+      "branches": [
+        {
+          "id": "main",
+          "length_mm": 137,
+          "wires": [
+            {
+              "from": {
+                "connector": "A",
+                "pin": 1
+              },
+              "to": {
+                "connector": "B",
+                "pin": 1
+              },
+              "color": "red"
+            },
+            {
+              "from": {
+                "connector": "A",
+                "pin": 2
+              },
+              "to": {
+                "connector": "B",
+                "pin": 2
+              },
+              "color": "black"
+            },
+            {
+              "from": {
+                "connector": "A",
+                "pin": 3
+              },
+              "to": {
+                "connector": "B",
+                "pin": 3
+              },
+              "color": "blue"
+            },
+            {
+              "from": {
+                "connector": "A",
+                "pin": 4
+              },
+              "to": {
+                "connector": "B",
+                "pin": 4
+              },
+              "color": "green"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "y_branch",
+      "style": "y_branch",
+      "connectors": [
+        {
+          "id": "S",
+          "asset": "generic_double_08"
+        },
+        {
+          "id": "U",
+          "asset": "generic_single_04"
+        },
+        {
+          "id": "L",
+          "asset": "generic_single_04"
+        }
+      ],
+      "branches": [
+        {
+          "id": "upper",
+          "length_mm": 263,
+          "wires": [
+            {
+              "from": {
+                "connector": "S",
+                "pin": 1
+              },
+              "to": {
+                "connector": "U",
+                "pin": 1
+              },
+              "color": "red"
+            },
+            {
+              "from": {
+                "connector": "S",
+                "pin": 3
+              },
+              "to": {
+                "connector": "U",
+                "pin": 2
+              },
+              "color": "black"
+            },
+            {
+              "from": {
+                "connector": "S",
+                "pin": 5
+              },
+              "to": {
+                "connector": "U",
+                "pin": 3
+              },
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "id": "lower",
+          "length_mm": 389,
+          "wires": [
+            {
+              "from": {
+                "connector": "S",
+                "pin": 2
+              },
+              "to": {
+                "connector": "L",
+                "pin": 1
+              },
+              "color": "green"
+            },
+            {
+              "from": {
+                "connector": "S",
+                "pin": 4
+              },
+              "to": {
+                "connector": "L",
+                "pin": 2
+              },
+              "color": "orange"
+            },
+            {
+              "from": {
+                "connector": "S",
+                "pin": 6
+              },
+              "to": {
+                "connector": "L",
+                "pin": 3
+              },
+              "color": "brown"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ribbon_fanout",
+      "style": "ribbon_fanout",
+      "connectors": [
+        {
+          "id": "A",
+          "asset": "generic_ribbon_12"
+        },
+        {
+          "id": "B",
+          "asset": "generic_ribbon_12"
+        }
+      ],
+      "branches": [
+        {
+          "id": "main",
+          "length_mm": 521,
+          "wires": [
+            {
+              "from": {
+                "connector": "A",
+                "pin": 1
+              },
+              "to": {
+                "connector": "B",
+                "pin": 1
+              },
+              "color": "red"
+            },
+            {
+              "from": {
+                "connector": "A",
+                "pin": 2
+              },
+              "to": {
+                "connector": "B",
+                "pin": 2
+              },
+              "color": "black"
+            },
+            {
+              "from": {
+                "connector": "A",
+                "pin": 3
+              },
+              "to": {
+                "connector": "B",
+                "pin": 3
+              },
+              "color": "blue"
+            },
+            {
+              "from": {
+                "connector": "A",
+                "pin": 4
+              },
+              "to": {
+                "connector": "B",
+                "pin": 4
+              },
+              "color": "green"
+            },
+            {
+              "from": {
+                "connector": "A",
+                "pin": 5
+              },
+              "to": {
+                "connector": "B",
+                "pin": 5
+              },
+              "color": "brown"
+            },
+            {
+              "from": {
+                "connector": "A",
+                "pin": 6
+              },
+              "to": {
+                "connector": "B",
+                "pin": 6
+              },
+              "color": "orange"
+            },
+            {
+              "from": {
+                "connector": "A",
+                "pin": 7
+              },
+              "to": {
+                "connector": "B",
+                "pin": 7
+              },
+              "color": "yellow"
+            },
+            {
+              "from": {
+                "connector": "A",
+                "pin": 8
+              },
+              "to": {
+                "connector": "B",
+                "pin": 8
+              },
+              "color": "violet"
+            },
+            {
+              "from": {
+                "connector": "A",
+                "pin": 9
+              },
+              "to": {
+                "connector": "B",
+                "pin": 9
+              },
+              "color": "gray"
+            },
+            {
+              "from": {
+                "connector": "A",
+                "pin": 10
+              },
+              "to": {
+                "connector": "B",
+                "pin": 10
+              },
+              "color": "pink"
+            },
+            {
+              "from": {
+                "connector": "A",
+                "pin": 11
+              },
+              "to": {
+                "connector": "B",
+                "pin": 11
+              },
+              "color": "white"
+            },
+            {
+              "from": {
+                "connector": "A",
+                "pin": 12
+              },
+              "to": {
+                "connector": "B",
+                "pin": 12
+              },
+              "color": "cyan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "circular_expanded",
+      "style": "circular_expanded",
+      "connectors": [
+        {
+          "id": "C",
+          "asset": "generic_circular_04"
+        },
+        {
+          "id": "F1",
+          "asset": "generic_ferrule"
+        },
+        {
+          "id": "F2",
+          "asset": "generic_ferrule"
+        },
+        {
+          "id": "F3",
+          "asset": "generic_ferrule"
+        },
+        {
+          "id": "F4",
+          "asset": "generic_ferrule"
+        }
+      ],
+      "branches": [
+        {
+          "id": "main",
+          "length_mm": 197,
+          "wires": [
+            {
+              "from": {
+                "connector": "C",
+                "pin": 1
+              },
+              "to": {
+                "connector": "F1",
+                "pin": 1
+              },
+              "color": "red"
+            },
+            {
+              "from": {
+                "connector": "C",
+                "pin": 2
+              },
+              "to": {
+                "connector": "F2",
+                "pin": 1
+              },
+              "color": "black"
+            },
+            {
+              "from": {
+                "connector": "C",
+                "pin": 3
+              },
+              "to": {
+                "connector": "F3",
+                "pin": 1
+              },
+              "color": "blue"
+            },
+            {
+              "from": {
+                "connector": "C",
+                "pin": 4
+              },
+              "to": {
+                "connector": "F4",
+                "pin": 1
+              },
+              "color": "green"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "asset_id": "generic_circular_04",
+  "fictional": true,
+  "origin": "original_parameterized_geometry",
+  "scope": "schematic_only_not_manufacturing_CAD",
+  "units": "drawing_units",
+  "view": "illustrative_face",
+  "pin_order": "illustrative_only_not_a_product_pinout",
+  "size": [
+    108,
+    108
+  ],
+  "pins": [
+    {
+      "number": 1,
+      "x": 37,
+      "y": 37
+    },
+    {
+      "number": 2,
+      "x": 71,
+      "y": 37
+    },
+    {
+      "number": 3,
+      "x": 37,
+      "y": 71
+    },
+    {
+      "number": 4,
+      "x": 71,
+      "y": 71
+    }
+  ],
+  "primitives": [
+    {
+      "kind": "circle",
+      "x": 54,
+      "y": 54,
+      "r": 47,
+      "color": "#263541",
+      "width": 1.6
+    },
+    {
+      "kind": "polyline",
+      "points": [
+        [
+          47,
+          9
+        ],
+        [
+          47,
+          17
+        ],
+        [
+          61,
+          17
+        ],
+        [
+          61,
+          9
+        ]
+      ],
+      "color": "#263541",
+      "width": 1.2
+    },
+    {
+      "kind": "circle",
+      "x": 37,
+      "y": 37,
+      "r": 6,
+      "color": "#263541",
+      "width": 1
+    },
+    {
+      "kind": "text",
+      "x": 34,
+      "y": 27,
+      "value": "1",
+      "size": 8,
+      "color": "#263541"
+    },
+    {
+      "kind": "circle",
+      "x": 71,
+      "y": 37,
+      "r": 6,
+      "color": "#263541",
+      "width": 1
+    },
+    {
+      "kind": "text",
+      "x": 68,
+      "y": 27,
+      "value": "2",
+      "size": 8,
+      "color": "#263541"
+    },
+    {
+      "kind": "circle",
+      "x": 37,
+      "y": 71,
+      "r": 6,
+      "color": "#263541",
+      "width": 1
+    },
+    {
+      "kind": "text",
+      "x": 34,
+      "y": 61,
+      "value": "3",
+      "size": 8,
+      "color": "#263541"
+    },
+    {
+      "kind": "circle",
+      "x": 71,
+      "y": 71,
+      "r": 6,
+      "color": "#263541",
+      "width": 1
+    },
+    {
+      "kind": "text",
+      "x": 68,
+      "y": 61,
+      "value": "4",
+      "size": 8,
+      "color": "#263541"
+    }
+  ]
+}

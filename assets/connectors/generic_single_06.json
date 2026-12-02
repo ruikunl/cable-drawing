@@ -1,0 +1,311 @@
+{
+  "asset_id": "generic_single_06",
+  "fictional": true,
+  "origin": "original_parameterized_geometry",
+  "scope": "schematic_only_not_manufacturing_CAD",
+  "units": "drawing_units",
+  "view": "illustrative_face",
+  "pin_order": "illustrative_only_not_a_product_pinout",
+  "size": [
+    54,
+    178
+  ],
+  "pins": [
+    {
+      "number": 1,
+      "x": 27,
+      "y": 28
+    },
+    {
+      "number": 2,
+      "x": 27,
+      "y": 53
+    },
+    {
+      "number": 3,
+      "x": 27,
+      "y": 78
+    },
+    {
+      "number": 4,
+      "x": 27,
+      "y": 103
+    },
+    {
+      "number": 5,
+      "x": 27,
+      "y": 128
+    },
+    {
+      "number": 6,
+      "x": 27,
+      "y": 153
+    }
+  ],
+  "primitives": [
+    {
+      "kind": "polyline",
+      "points": [
+        [
+          3,
+          10
+        ],
+        [
+          51,
+          10
+        ],
+        [
+          51,
+          172
+        ],
+        [
+          3,
+          172
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "color": "#263541",
+      "width": 1.6
+    },
+    {
+      "kind": "polyline",
+      "points": [
+        [
+          18.0,
+          3
+        ],
+        [
+          36.0,
+          3
+        ],
+        [
+          36.0,
+          10
+        ],
+        [
+          18.0,
+          10
+        ],
+        [
+          18.0,
+          3
+        ]
+      ],
+      "color": "#263541",
+      "width": 1.3
+    },
+    {
+      "kind": "polyline",
+      "points": [
+        [
+          22,
+          23
+        ],
+        [
+          32,
+          23
+        ],
+        [
+          32,
+          33
+        ],
+        [
+          22,
+          33
+        ],
+        [
+          22,
+          23
+        ]
+      ],
+      "color": "#263541",
+      "width": 0.8
+    },
+    {
+      "kind": "text",
+      "x": 15,
+      "y": 21,
+      "value": "1",
+      "size": 7,
+      "color": "#263541"
+    },
+    {
+      "kind": "polyline",
+      "points": [
+        [
+          22,
+          48
+        ],
+        [
+          32,
+          48
+        ],
+        [
+          32,
+          58
+        ],
+        [
+          22,
+          58
+        ],
+        [
+          22,
+          48
+        ]
+      ],
+      "color": "#263541",
+      "width": 0.8
+    },
+    {
+      "kind": "text",
+      "x": 15,
+      "y": 46,
+      "value": "2",
+      "size": 7,
+      "color": "#263541"
+    },
+    {
+      "kind": "polyline",
+      "points": [
+        [
+          22,
+          73
+        ],
+        [
+          32,
+          73
+        ],
+        [
+          32,
+          83
+        ],
+        [
+          22,
+          83
+        ],
+        [
+          22,
+          73
+        ]
+      ],
+      "color": "#263541",
+      "width": 0.8
+    },
+    {
+      "kind": "text",
+      "x": 15,
+      "y": 71,
+      "value": "3",
+      "size": 7,
+      "color": "#263541"
+    },
+    {
+      "kind": "polyline",
+      "points": [
+        [
+          22,
+          98
+        ],
+        [
+          32,
+          98
+        ],
+        [
+          32,
+          108
+        ],
+        [
+          22,
+          108
+        ],
+        [
+          22,
+          98
+        ]
+      ],
+      "color": "#263541",
+      "width": 0.8
+    },
+    {
+      "kind": "text",
+      "x": 15,
+      "y": 96,
+      "value": "4",
+      "size": 7,
+      "color": "#263541"
+    },
+    {
+      "kind": "polyline",
+      "points": [
+        [
+          22,
+          123
+        ],
+        [
+          32,
+          123
+        ],
+        [
+          32,
+          133
+        ],
+        [
+          22,
+          133
+        ],
+        [
+          22,
+          123
+        ]
+      ],
+      "color": "#263541",
+      "width": 0.8
+    },
+    {
+      "kind": "text",
+      "x": 15,
+      "y": 121,
+      "value": "5",
+      "size": 7,
+      "color": "#263541"
+    },
+    {
+      "kind": "polyline",
+      "points": [
+        [
+          22,
+          148
+        ],
+        [
+          32,
+          148
+        ],
+        [
+          32,
+          158
+        ],
+        [
+          22,
+          158
+        ],
+        [
+          22,
+          148
+        ]
+      ],
+      "color": "#263541",
+      "width": 0.8
+    },
+    {
+      "kind": "text",
+      "x": 15,
+      "y": 146,
+      "value": "6",
+      "size": 7,
+      "color": "#263541"
+    }
+  ]
+}

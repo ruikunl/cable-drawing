@@ -1,0 +1,91 @@
+{
+  "asset_id": "generic_ferrule",
+  "fictional": true,
+  "origin": "original_parameterized_geometry",
+  "scope": "schematic_only_not_manufacturing_CAD",
+  "units": "drawing_units",
+  "view": "illustrative_side",
+  "pin_order": "illustrative_only_not_a_product_pinout",
+  "size": [
+    87,
+    48
+  ],
+  "pins": [
+    {
+      "number": 1,
+      "x": 7,
+      "y": 24
+    }
+  ],
+  "primitives": [
+    {
+      "kind": "polyline",
+      "points": [
+        [
+          7,
+          12
+        ],
+        [
+          40,
+          12
+        ],
+        [
+          40,
+          36
+        ],
+        [
+          7,
+          36
+        ],
+        [
+          7,
+          12
+        ]
+      ],
+      "color": "#263541",
+      "width": 1.5
+    },
+    {
+      "kind": "polyline",
+      "points": [
+        [
+          40,
+          18
+        ],
+        [
+          79,
+          18
+        ],
+        [
+          79,
+          30
+        ],
+        [
+          40,
+          30
+        ],
+        [
+          40,
+          18
+        ]
+      ],
+      "color": "#263541",
+      "width": 1.2
+    },
+    {
+      "kind": "polyline",
+      "points": [
+        [
+          12,
+          15
+        ],
+        [
+          12,
+          33
+        ]
+      ],
+      "color": "#74818a",
+      "width": 1
+    }
+  ]
+}

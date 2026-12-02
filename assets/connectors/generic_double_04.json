@@ -1,0 +1,231 @@
+{
+  "asset_id": "generic_double_04",
+  "fictional": true,
+  "origin": "original_parameterized_geometry",
+  "scope": "schematic_only_not_manufacturing_CAD",
+  "units": "drawing_units",
+  "view": "illustrative_face",
+  "pin_order": "illustrative_only_not_a_product_pinout",
+  "size": [
+    78,
+    78
+  ],
+  "pins": [
+    {
+      "number": 1,
+      "x": 27,
+      "y": 28
+    },
+    {
+      "number": 2,
+      "x": 52,
+      "y": 28
+    },
+    {
+      "number": 3,
+      "x": 27,
+      "y": 53
+    },
+    {
+      "number": 4,
+      "x": 52,
+      "y": 53
+    }
+  ],
+  "primitives": [
+    {
+      "kind": "polyline",
+      "points": [
+        [
+          3,
+          10
+        ],
+        [
+          75,
+          10
+        ],
+        [
+          75,
+          72
+        ],
+        [
+          3,
+          72
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "color": "#263541",
+      "width": 1.6
+    },
+    {
+      "kind": "polyline",
+      "points": [
+        [
+          30.0,
+          3
+        ],
+        [
+          48.0,
+          3
+        ],
+        [
+          48.0,
+          10
+        ],
+        [
+          30.0,
+          10
+        ],
+        [
+          30.0,
+          3
+        ]
+      ],
+      "color": "#263541",
+      "width": 1.3
+    },
+    {
+      "kind": "polyline",
+      "points": [
+        [
+          22,
+          23
+        ],
+        [
+          32,
+          23
+        ],
+        [
+          32,
+          33
+        ],
+        [
+          22,
+          33
+        ],
+        [
+          22,
+          23
+        ]
+      ],
+      "color": "#263541",
+      "width": 0.8
+    },
+    {
+      "kind": "text",
+      "x": 15,
+      "y": 21,
+      "value": "1",
+      "size": 7,
+      "color": "#263541"
+    },
+    {
+      "kind": "polyline",
+      "points": [
+        [
+          47,
+          23
+        ],
+        [
+          57,
+          23
+        ],
+        [
+          57,
+          33
+        ],
+        [
+          47,
+          33
+        ],
+        [
+          47,
+          23
+        ]
+      ],
+      "color": "#263541",
+      "width": 0.8
+    },
+    {
+      "kind": "text",
+      "x": 40,
+      "y": 21,
+      "value": "2",
+      "size": 7,
+      "color": "#263541"
+    },
+    {
+      "kind": "polyline",
+      "points": [
+        [
+          22,
+          48
+        ],
+        [
+          32,
+          48
+        ],
+        [
+          32,
+          58
+        ],
+        [
+          22,
+          58
+        ],
+        [
+          22,
+          48
+        ]
+      ],
+      "color": "#263541",
+      "width": 0.8
+    },
+    {
+      "kind": "text",
+      "x": 15,
+      "y": 46,
+      "value": "3",
+      "size": 7,
+      "color": "#263541"
+    },
+    {
+      "kind": "polyline",
+      "points": [
+        [
+          47,
+          48
+        ],
+        [
+          57,
+          48
+        ],
+        [
+          57,
+          58
+        ],
+        [
+          47,
+          58
+        ],
+        [
+          47,
+          48
+        ]
+      ],
+      "color": "#263541",
+      "width": 0.8
+    },
+    {
+      "kind": "text",
+      "x": 40,
+      "y": 46,
+      "value": "4",
+      "size": 7,
+      "color": "#263541"
+    }
+  ]
+}

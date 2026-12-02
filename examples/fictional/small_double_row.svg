@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="841.89" height="595.28" viewBox="0 0 841.89 595.28">
+  <polyline points="24.000,24.000 817.890,24.000 817.890,571.280 24.000,571.280 24.000,24.000" fill="none" stroke="#263541" stroke-width="1.2" />
+  <polyline points="24.000,491.000 817.890,491.000" fill="none" stroke="#263541" stroke-width="1.2" />
+  <polyline points="24.000,531.140 817.890,531.140" fill="none" stroke="#263541" stroke-width="0.8" />
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="31" y="503.0" font-family="sans-serif" font-size="7">Company</text>
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="31" y="543.14" font-family="sans-serif" font-size="7">Logo</text>
+  <polyline points="325.678,491.000 325.678,571.280" fill="none" stroke="#263541" stroke-width="0.8" />
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="332.6782" y="503.0" font-family="sans-serif" font-size="7">Cable name</text>
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="332.6782" y="543.14" font-family="sans-serif" font-size="7">Cable no.</text>
+  <polyline points="524.151,491.000 524.151,571.280" fill="none" stroke="#263541" stroke-width="0.8" />
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="531.1507" y="503.0" font-family="sans-serif" font-size="7">Drawing no.</text>
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="531.1507" y="543.14" font-family="sans-serif" font-size="7">Drawn by</text>
+  <polyline points="698.807,491.000 698.807,571.280" fill="none" stroke="#263541" stroke-width="0.8" />
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="705.8065" y="503.0" font-family="sans-serif" font-size="7">Revision</text>
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="705.8065" y="543.14" font-family="sans-serif" font-size="7">Checked by</text>
+  <text fill="#263541" stroke="none" stroke-width="1" x="48" y="59" font-family="sans-serif" font-size="17">FICTIONAL DEMO / Small double-row connector</text>
+  <text fill="#74818a" stroke="none" stroke-width="1" x="48" y="78" font-family="sans-serif" font-size="9">Direct diagonal segments start at cavity centers. Pin numbers are illustrative.</text>
+  <polyline points="92.050,195.500 189.250,195.500 189.250,279.200 92.050,279.200 92.050,195.500" fill="none" stroke="#263541" stroke-width="2.16" />
+  <polyline points="128.500,186.050 152.800,186.050 152.800,195.500 128.500,195.500 128.500,186.050" fill="none" stroke="#263541" stroke-width="1.7550000000000001" />
+  <polyline points="117.700,213.050 131.200,213.050 131.200,226.550 117.700,226.550 117.700,213.050" fill="none" stroke="#263541" stroke-width="1.08" />
+  <text fill="#263541" stroke="none" stroke-width="1.35" x="108.25" y="210.35" font-family="sans-serif" font-size="9.450000000000001">1</text>
+  <polyline points="151.450,213.050 164.950,213.050 164.950,226.550 151.450,226.550 151.450,213.050" fill="none" stroke="#263541" stroke-width="1.08" />
+  <text fill="#263541" stroke="none" stroke-width="1.35" x="142.0" y="210.35" font-family="sans-serif" font-size="9.450000000000001">2</text>
+  <polyline points="117.700,246.800 131.200,246.800 131.200,260.300 117.700,260.300 117.700,246.800" fill="none" stroke="#263541" stroke-width="1.08" />
+  <text fill="#263541" stroke="none" stroke-width="1.35" x="108.25" y="244.1" font-family="sans-serif" font-size="9.450000000000001">3</text>
+  <polyline points="151.450,246.800 164.950,246.800 164.950,260.300 151.450,260.300 151.450,246.800" fill="none" stroke="#263541" stroke-width="1.08" />
+  <text fill="#263541" stroke="none" stroke-width="1.35" x="142.0" y="244.1" font-family="sans-serif" font-size="9.450000000000001">4</text>
+  <text fill="#263541" stroke="none" stroke-width="1" x="88" y="170" font-family="sans-serif" font-size="10">A / generic_double_04</text>
+  <polyline points="693.900,170.000 756.300,170.000 756.300,315.600 693.900,315.600 693.900,170.000" fill="none" stroke="#263541" stroke-width="2.08" />
+  <polyline points="713.400,160.900 736.800,160.900 736.800,170.000 713.400,170.000 713.400,160.900" fill="none" stroke="#263541" stroke-width="1.6900000000000002" />
+  <polyline points="718.600,186.900 731.600,186.900 731.600,199.900 718.600,199.900 718.600,186.900" fill="none" stroke="#263541" stroke-width="1.04" />
+  <text fill="#263541" stroke="none" stroke-width="1.3" x="709.5" y="184.3" font-family="sans-serif" font-size="9.1">1</text>
+  <polyline points="718.600,219.400 731.600,219.400 731.600,232.400 718.600,232.400 718.600,219.400" fill="none" stroke="#263541" stroke-width="1.04" />
+  <text fill="#263541" stroke="none" stroke-width="1.3" x="709.5" y="216.8" font-family="sans-serif" font-size="9.1">2</text>
+  <polyline points="718.600,251.900 731.600,251.900 731.600,264.900 718.600,264.900 718.600,251.900" fill="none" stroke="#263541" stroke-width="1.04" />
+  <text fill="#263541" stroke="none" stroke-width="1.3" x="709.5" y="249.3" font-family="sans-serif" font-size="9.1">3</text>
+  <polyline points="718.600,284.400 731.600,284.400 731.600,297.400 718.600,297.400 718.600,284.400" fill="none" stroke="#263541" stroke-width="1.04" />
+  <text fill="#263541" stroke="none" stroke-width="1.3" x="709.5" y="281.8" font-family="sans-serif" font-size="9.1">4</text>
+  <text fill="#263541" stroke="none" stroke-width="1" x="690" y="145" font-family="sans-serif" font-size="10">B / generic_single_04</text>
+  <polyline points="204.000,119.000 673.000,119.000" fill="none" stroke="#74818a" stroke-width="0.7" />
+  <polyline points="204.000,114.000 204.000,124.000" fill="none" stroke="#74818a" stroke-width="0.7" />
+  <polyline points="673.000,114.000 673.000,124.000" fill="none" stroke="#74818a" stroke-width="0.7" />
+  <polyline points="209.000,117.000 204.000,119.000 209.000,121.000" fill="none" stroke="#74818a" stroke-width="0.7" />
+  <polyline points="668.000,117.000 673.000,119.000 668.000,121.000" fill="none" stroke="#74818a" stroke-width="0.7" />
+  <text fill="#263541" stroke="none" stroke-width="1" x="421.5" y="112" font-family="sans-serif" font-size="10">137 mm</text>
+  <polyline points="124.450,219.800 290.000,176.000 595.000,176.000 725.100,193.400" fill="none" stroke="#b73e45" stroke-width="1.6" data-role="wire" data-wire="wire-1" />
+  <text fill="#263541" stroke="none" stroke-width="1" data-role="wire-color" data-wire="wire-1" x="350" y="169" font-family="sans-serif" font-size="9">Red</text>
+  <polyline points="158.200,219.800 290.000,222.000 595.000,222.000 725.100,225.900" fill="none" stroke="#29333d" stroke-width="1.6" data-role="wire" data-wire="wire-2" />
+  <text fill="#263541" stroke="none" stroke-width="1" data-role="wire-color" data-wire="wire-2" x="350" y="215" font-family="sans-serif" font-size="9">Black</text>
+  <polyline points="124.450,253.550 290.000,268.000 595.000,268.000 725.100,258.400" fill="none" stroke="#356cba" stroke-width="1.6" data-role="wire" data-wire="wire-3" />
+  <text fill="#263541" stroke="none" stroke-width="1" data-role="wire-color" data-wire="wire-3" x="350" y="261" font-family="sans-serif" font-size="9">Blue</text>
+  <polyline points="158.200,253.550 290.000,314.000 595.000,314.000 725.100,290.900" fill="none" stroke="#33815d" stroke-width="1.6" data-role="wire" data-wire="wire-4" />
+  <text fill="#263541" stroke="none" stroke-width="1" data-role="wire-color" data-wire="wire-4" x="350" y="307" font-family="sans-serif" font-size="9">Green</text>
+  <text fill="#263541" stroke="none" stroke-width="1" x="88" y="397" font-family="sans-serif" font-size="10">Illustrative connections: A1-B1, A2-B2, A3-B3, A4-B4</text>
+  <text fill="#74818a" stroke="none" stroke-width="1" x="88" y="421" font-family="sans-serif" font-size="9">No manufacturing dimensions, material specification or tolerance is defined.</text>
+</svg>

@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="841.89" height="595.28" viewBox="0 0 841.89 595.28">
+  <polyline points="24.000,24.000 817.890,24.000 817.890,571.280 24.000,571.280 24.000,24.000" fill="none" stroke="#263541" stroke-width="1.2" />
+  <polyline points="24.000,491.000 817.890,491.000" fill="none" stroke="#263541" stroke-width="1.2" />
+  <polyline points="24.000,531.140 817.890,531.140" fill="none" stroke="#263541" stroke-width="0.8" />
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="31" y="503.0" font-family="sans-serif" font-size="7">Company</text>
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="31" y="543.14" font-family="sans-serif" font-size="7">Logo</text>
+  <polyline points="325.678,491.000 325.678,571.280" fill="none" stroke="#263541" stroke-width="0.8" />
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="332.6782" y="503.0" font-family="sans-serif" font-size="7">Cable name</text>
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="332.6782" y="543.14" font-family="sans-serif" font-size="7">Cable no.</text>
+  <polyline points="524.151,491.000 524.151,571.280" fill="none" stroke="#263541" stroke-width="0.8" />
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="531.1507" y="503.0" font-family="sans-serif" font-size="7">Drawing no.</text>
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="531.1507" y="543.14" font-family="sans-serif" font-size="7">Drawn by</text>
+  <polyline points="698.807,491.000 698.807,571.280" fill="none" stroke="#263541" stroke-width="0.8" />
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="705.8065" y="503.0" font-family="sans-serif" font-size="7">Revision</text>
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="705.8065" y="543.14" font-family="sans-serif" font-size="7">Checked by</text>
+  <text fill="#263541" stroke="none" stroke-width="1" x="48" y="59" font-family="sans-serif" font-size="17">FICTIONAL DEMO / Four circular contacts expanded</text>
+  <text fill="#74818a" stroke="none" stroke-width="1" x="48" y="78" font-family="sans-serif" font-size="9">The main diagram expands contacts into one row; the separate face view shows a fictional pin order.</text>
+  <text fill="#263541" stroke="none" stroke-width="1" x="170" y="143" font-family="sans-serif" font-size="10">C / expanded contact row</text>
+  <polyline points="166.000,157.000 584.000,157.000" fill="none" stroke="#74818a" stroke-width="1" />
+  <circle cx="194" cy="177" r="7" fill="none" stroke="#263541" stroke-width="1.2" />
+  <text fill="#263541" stroke="none" stroke-width="1" x="191" y="164" font-family="sans-serif" font-size="9">1</text>
+  <polyline points="194.000,184.000 194.000,338.000" fill="none" stroke="#b73e45" stroke-width="1.6" data-role="wire" data-wire="wire-1" />
+  <text fill="#263541" stroke="none" stroke-width="1" data-role="wire-color" data-wire="wire-1" x="203" y="256" font-family="sans-serif" font-size="9">Red</text>
+  <polyline points="201.800,338.000 201.800,359.450 186.200,359.450 186.200,338.000 201.800,338.000" fill="none" stroke="#263541" stroke-width="0.9750000000000001" />
+  <polyline points="197.900,359.450 197.900,384.800 190.100,384.800 190.100,359.450 197.900,359.450" fill="none" stroke="#263541" stroke-width="0.78" />
+  <polyline points="199.850,341.250 188.150,341.250" fill="none" stroke="#74818a" stroke-width="0.65" />
+  <text fill="#263541" stroke="none" stroke-width="1" x="186" y="414" font-family="sans-serif" font-size="9">F1</text>
+  <circle cx="306" cy="177" r="7" fill="none" stroke="#263541" stroke-width="1.2" />
+  <text fill="#263541" stroke="none" stroke-width="1" x="303" y="164" font-family="sans-serif" font-size="9">2</text>
+  <polyline points="306.000,184.000 306.000,338.000" fill="none" stroke="#29333d" stroke-width="1.6" data-role="wire" data-wire="wire-2" />
+  <text fill="#263541" stroke="none" stroke-width="1" data-role="wire-color" data-wire="wire-2" x="315" y="256" font-family="sans-serif" font-size="9">Black</text>
+  <polyline points="313.800,338.000 313.800,359.450 298.200,359.450 298.200,338.000 313.800,338.000" fill="none" stroke="#263541" stroke-width="0.9750000000000001" />
+  <polyline points="309.900,359.450 309.900,384.800 302.100,384.800 302.100,359.450 309.900,359.450" fill="none" stroke="#263541" stroke-width="0.78" />
+  <polyline points="311.850,341.250 300.150,341.250" fill="none" stroke="#74818a" stroke-width="0.65" />
+  <text fill="#263541" stroke="none" stroke-width="1" x="298" y="414" font-family="sans-serif" font-size="9">F2</text>
+  <circle cx="418" cy="177" r="7" fill="none" stroke="#263541" stroke-width="1.2" />
+  <text fill="#263541" stroke="none" stroke-width="1" x="415" y="164" font-family="sans-serif" font-size="9">3</text>
+  <polyline points="418.000,184.000 418.000,338.000" fill="none" stroke="#356cba" stroke-width="1.6" data-role="wire" data-wire="wire-3" />
+  <text fill="#263541" stroke="none" stroke-width="1" data-role="wire-color" data-wire="wire-3" x="427" y="256" font-family="sans-serif" font-size="9">Blue</text>
+  <polyline points="425.800,338.000 425.800,359.450 410.200,359.450 410.200,338.000 425.800,338.000" fill="none" stroke="#263541" stroke-width="0.9750000000000001" />
+  <polyline points="421.900,359.450 421.900,384.800 414.100,384.800 414.100,359.450 421.900,359.450" fill="none" stroke="#263541" stroke-width="0.78" />
+  <polyline points="423.850,341.250 412.150,341.250" fill="none" stroke="#74818a" stroke-width="0.65" />
+  <text fill="#263541" stroke="none" stroke-width="1" x="410" y="414" font-family="sans-serif" font-size="9">F3</text>
+  <circle cx="530" cy="177" r="7" fill="none" stroke="#263541" stroke-width="1.2" />
+  <text fill="#263541" stroke="none" stroke-width="1" x="527" y="164" font-family="sans-serif" font-size="9">4</text>
+  <polyline points="530.000,184.000 530.000,338.000" fill="none" stroke="#33815d" stroke-width="1.6" data-role="wire" data-wire="wire-4" />
+  <text fill="#263541" stroke="none" stroke-width="1" data-role="wire-color" data-wire="wire-4" x="539" y="256" font-family="sans-serif" font-size="9">Green</text>
+  <polyline points="537.800,338.000 537.800,359.450 522.200,359.450 522.200,338.000 537.800,338.000" fill="none" stroke="#263541" stroke-width="0.9750000000000001" />
+  <polyline points="533.900,359.450 533.900,384.800 526.100,384.800 526.100,359.450 533.900,359.450" fill="none" stroke="#263541" stroke-width="0.78" />
+  <polyline points="535.850,341.250 524.150,341.250" fill="none" stroke="#74818a" stroke-width="0.65" />
+  <text fill="#263541" stroke="none" stroke-width="1" x="522" y="414" font-family="sans-serif" font-size="9">F4</text>
+  <polyline points="133.000,184.000 133.000,338.000" fill="none" stroke="#74818a" stroke-width="0.7" />
+  <polyline points="128.000,184.000 138.000,184.000" fill="none" stroke="#74818a" stroke-width="1" />
+  <polyline points="128.000,338.000 138.000,338.000" fill="none" stroke="#74818a" stroke-width="1" />
+  <text fill="#263541" stroke="none" stroke-width="1" x="81" y="264" font-family="sans-serif" font-size="9">197 mm</text>
+  <text fill="#263541" stroke="none" stroke-width="1" x="645" y="143" font-family="sans-serif" font-size="10">C / illustrative face</text>
+  <circle cx="711.4" cy="230.4" r="51.7" fill="none" stroke="#263541" stroke-width="1.7600000000000002" />
+  <polyline points="703.700,180.900 703.700,189.700 719.100,189.700 719.100,180.900" fill="none" stroke="#263541" stroke-width="1.32" />
+  <circle cx="692.7" cy="211.7" r="6.6000000000000005" fill="none" stroke="#263541" stroke-width="1.1" />
+  <text fill="#263541" stroke="none" stroke-width="1.1" x="689.4" y="200.7" font-family="sans-serif" font-size="8.8">1</text>
+  <circle cx="730.1" cy="211.7" r="6.6000000000000005" fill="none" stroke="#263541" stroke-width="1.1" />
+  <text fill="#263541" stroke="none" stroke-width="1.1" x="726.8" y="200.7" font-family="sans-serif" font-size="8.8">2</text>
+  <circle cx="692.7" cy="249.10000000000002" r="6.6000000000000005" fill="none" stroke="#263541" stroke-width="1.1" />
+  <text fill="#263541" stroke="none" stroke-width="1.1" x="689.4" y="238.10000000000002" font-family="sans-serif" font-size="8.8">3</text>
+  <circle cx="730.1" cy="249.10000000000002" r="6.6000000000000005" fill="none" stroke="#263541" stroke-width="1.1" />
+  <text fill="#263541" stroke="none" stroke-width="1.1" x="726.8" y="238.10000000000002" font-family="sans-serif" font-size="8.8">4</text>
+  <text fill="#74818a" stroke="none" stroke-width="1" x="641" y="318" font-family="sans-serif" font-size="9">Pin order applies only</text>
+  <text fill="#74818a" stroke="none" stroke-width="1" x="641" y="332" font-family="sans-serif" font-size="9">to this fictional example.</text>
+  <text fill="#74818a" stroke="none" stroke-width="1" x="170" y="455" font-family="sans-serif" font-size="9">Four separate generic_ferrule ends; no common electrical node is implied.</text>
+</svg>

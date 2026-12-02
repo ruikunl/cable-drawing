@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="841.89" height="595.28" viewBox="0 0 841.89 595.28">
+  <polyline points="24.000,24.000 817.890,24.000 817.890,571.280 24.000,571.280 24.000,24.000" fill="none" stroke="#263541" stroke-width="1.2" />
+  <polyline points="24.000,491.000 817.890,491.000" fill="none" stroke="#263541" stroke-width="1.2" />
+  <polyline points="24.000,531.140 817.890,531.140" fill="none" stroke="#263541" stroke-width="0.8" />
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="31" y="503.0" font-family="sans-serif" font-size="7">Company</text>
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="31" y="543.14" font-family="sans-serif" font-size="7">Logo</text>
+  <polyline points="325.678,491.000 325.678,571.280" fill="none" stroke="#263541" stroke-width="0.8" />
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="332.6782" y="503.0" font-family="sans-serif" font-size="7">Cable name</text>
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="332.6782" y="543.14" font-family="sans-serif" font-size="7">Cable no.</text>
+  <polyline points="524.151,491.000 524.151,571.280" fill="none" stroke="#263541" stroke-width="0.8" />
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="531.1507" y="503.0" font-family="sans-serif" font-size="7">Drawing no.</text>
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="531.1507" y="543.14" font-family="sans-serif" font-size="7">Drawn by</text>
+  <polyline points="698.807,491.000 698.807,571.280" fill="none" stroke="#263541" stroke-width="0.8" />
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="705.8065" y="503.0" font-family="sans-serif" font-size="7">Revision</text>
+  <text fill="#74818a" stroke="none" stroke-width="1" data-role="field-label" x="705.8065" y="543.14" font-family="sans-serif" font-size="7">Checked by</text>
+</svg>

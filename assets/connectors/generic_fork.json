@@ -1,0 +1,108 @@
+{
+  "asset_id": "generic_fork",
+  "fictional": true,
+  "origin": "original_parameterized_geometry",
+  "scope": "schematic_only_not_manufacturing_CAD",
+  "units": "drawing_units",
+  "view": "illustrative_side",
+  "pin_order": "illustrative_only_not_a_product_pinout",
+  "size": [
+    98,
+    58
+  ],
+  "pins": [
+    {
+      "number": 1,
+      "x": 5,
+      "y": 29
+    }
+  ],
+  "primitives": [
+    {
+      "kind": "polyline",
+      "points": [
+        [
+          5,
+          19
+        ],
+        [
+          35,
+          19
+        ],
+        [
+          35,
+          39
+        ],
+        [
+          5,
+          39
+        ],
+        [
+          5,
+          19
+        ]
+      ],
+      "color": "#263541",
+      "width": 1.5
+    },
+    {
+      "kind": "polyline",
+      "points": [
+        [
+          35,
+          19
+        ],
+        [
+          51,
+          19
+        ],
+        [
+          62,
+          7
+        ],
+        [
+          91,
+          7
+        ],
+        [
+          91,
+          18
+        ],
+        [
+          69,
+          18
+        ],
+        [
+          60,
+          29
+        ],
+        [
+          69,
+          40
+        ],
+        [
+          91,
+          40
+        ],
+        [
+          91,
+          51
+        ],
+        [
+          62,
+          51
+        ],
+        [
+          51,
+          39
+        ],
+        [
+          35,
+          39
+        ]
+      ],
+      "color": "#263541",
+      "width": 1.5
+    }
+  ]
+}
